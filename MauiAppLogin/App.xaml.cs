@@ -13,7 +13,7 @@ namespace MauiAppLogin
         {
             var janela = base.CreateWindow(activationState);
 
-            janela.Height = 800;
+            janela.Height = 700;
             janela.Width = 450;
 
             return janela;
